@@ -1,0 +1,1740 @@
+[
+    {
+        "id": 1,
+        "timestamp": "2026-08-12 00:05:41",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 2.86,
+        "confidence": 2.86,
+        "top_factors": [],
+        "features": {
+            "logon_count": 37,
+            "off_hours_logons": 21,
+            "distinct_pcs": 19,
+            "usb_connects": 13,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-08-12 00:12:38",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 3.21,
+        "confidence": 3.21,
+        "top_factors": [],
+        "features": {
+            "logon_count": 30,
+            "off_hours_logons": 20,
+            "distinct_pcs": 17,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 3,
+        "timestamp": "2026-08-12 00:13:35",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 19.92,
+        "confidence": 19.92,
+        "top_factors": [],
+        "features": {
+            "logon_count": 13,
+            "off_hours_logons": 13,
+            "distinct_pcs": 11,
+            "usb_connects": 11,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 12,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 4,
+        "timestamp": "2026-08-12 00:13:50",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.89,
+        "confidence": 0.89,
+        "top_factors": [],
+        "features": {
+            "logon_count": 13,
+            "off_hours_logons": 13,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 12,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 5,
+        "timestamp": "2026-08-12 00:13:55",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.67,
+        "confidence": 0.67,
+        "top_factors": [],
+        "features": {
+            "logon_count": 13,
+            "off_hours_logons": 2,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 12,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 6,
+        "timestamp": "2026-08-12 00:13:59",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.26,
+        "confidence": 0.26,
+        "top_factors": [],
+        "features": {
+            "logon_count": -6,
+            "off_hours_logons": 2,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 12,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 7,
+        "timestamp": "2026-08-12 00:14:11",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.28,
+        "confidence": 0.28,
+        "top_factors": [],
+        "features": {
+            "logon_count": -6,
+            "off_hours_logons": 2,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 17,
+            "sensitive_files_to_usb": 14,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 8,
+        "timestamp": "2026-08-12 00:14:17",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 1.38,
+        "confidence": 1.38,
+        "top_factors": [],
+        "features": {
+            "logon_count": -6,
+            "off_hours_logons": 2,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 17,
+            "sensitive_files_to_usb": 14,
+            "total_emails_sent": 17,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 9,
+        "timestamp": "2026-08-12 00:14:22",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 1.91,
+        "confidence": 1.91,
+        "top_factors": [],
+        "features": {
+            "logon_count": -6,
+            "off_hours_logons": 2,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 17,
+            "sensitive_files_to_usb": 14,
+            "total_emails_sent": 17,
+            "external_emails_sent": 15,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 10,
+        "timestamp": "2026-08-12 00:14:28",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.15,
+        "confidence": 0.15,
+        "top_factors": [],
+        "features": {
+            "logon_count": -6,
+            "off_hours_logons": 2,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 17,
+            "sensitive_files_to_usb": 14,
+            "total_emails_sent": 17,
+            "external_emails_sent": 15,
+            "total_attachments": 15,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 11,
+        "timestamp": "2026-08-12 00:14:36",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.15,
+        "confidence": 0.15,
+        "top_factors": [],
+        "features": {
+            "logon_count": -6,
+            "off_hours_logons": 2,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 17,
+            "sensitive_files_to_usb": 14,
+            "total_emails_sent": 17,
+            "external_emails_sent": 15,
+            "total_attachments": 23,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 12,
+        "timestamp": "2026-08-12 00:14:45",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.15,
+        "confidence": 0.15,
+        "top_factors": [],
+        "features": {
+            "logon_count": -6,
+            "off_hours_logons": 2,
+            "distinct_pcs": 2,
+            "usb_connects": -2,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 39,
+            "sensitive_files_to_usb": 20,
+            "total_emails_sent": 17,
+            "external_emails_sent": 15,
+            "total_attachments": 23,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 13,
+        "timestamp": "2026-08-12 17:55:09",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 7.82,
+        "confidence": 7.82,
+        "top_factors": [
+            {
+                "feature": "USB Connections",
+                "shap_value": -1.2789
+            },
+            {
+                "feature": "Team",
+                "shap_value": -0.6199
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.4111
+            },
+            {
+                "feature": "Role",
+                "shap_value": 0.3438
+            },
+            {
+                "feature": "External Emails Sent",
+                "shap_value": -0.3137
+            },
+            {
+                "feature": "Logon Count",
+                "shap_value": 0.294
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.286
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": 0.2781
+            }
+        ],
+        "features": {
+            "logon_count": 12,
+            "off_hours_logons": 0,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 14,
+        "timestamp": "2026-08-12 17:55:23",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 1.4,
+        "confidence": 1.4,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.1291
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": -1.1107
+            },
+            {
+                "feature": "Team",
+                "shap_value": -0.4668
+            },
+            {
+                "feature": "Role",
+                "shap_value": 0.3512
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.3328
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3088
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.2869
+            },
+            {
+                "feature": "Logon Count",
+                "shap_value": -0.2667
+            }
+        ],
+        "features": {
+            "logon_count": 0,
+            "off_hours_logons": 0,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 14,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 15,
+        "timestamp": "2026-08-12 17:55:28",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 1.4,
+        "confidence": 1.4,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.1291
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": -1.1107
+            },
+            {
+                "feature": "Team",
+                "shap_value": -0.4668
+            },
+            {
+                "feature": "Role",
+                "shap_value": 0.3512
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.3328
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3088
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.2869
+            },
+            {
+                "feature": "Logon Count",
+                "shap_value": -0.2667
+            }
+        ],
+        "features": {
+            "logon_count": 0,
+            "off_hours_logons": 0,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 42,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 16,
+        "timestamp": "2026-08-12 18:31:08",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "INSIDER",
+        "severity": "Critical",
+        "risk_score_100": 97.17,
+        "confidence": 97.17,
+        "top_factors": [],
+        "features": {
+            "logon_count": 32,
+            "off_hours_logons": 22,
+            "distinct_pcs": 19,
+            "usb_connects": 27,
+            "off_hours_usb": 20,
+            "files_copied_to_usb": 17,
+            "sensitive_files_to_usb": 10,
+            "total_emails_sent": 145,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 17,
+        "timestamp": "2026-08-12 18:33:06",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "INSIDER",
+        "severity": "Critical",
+        "risk_score_100": 91.13,
+        "confidence": 91.13,
+        "top_factors": [],
+        "features": {
+            "logon_count": 23,
+            "off_hours_logons": 28,
+            "distinct_pcs": 27,
+            "usb_connects": 30,
+            "off_hours_usb": 20,
+            "files_copied_to_usb": 107,
+            "sensitive_files_to_usb": 20,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 18,
+        "timestamp": "2026-08-12 18:33:14",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "INSIDER",
+        "severity": "Critical",
+        "risk_score_100": 91.13,
+        "confidence": 91.13,
+        "top_factors": [],
+        "features": {
+            "logon_count": 23,
+            "off_hours_logons": 28,
+            "distinct_pcs": 27,
+            "usb_connects": 30,
+            "off_hours_usb": 20,
+            "files_copied_to_usb": 56,
+            "sensitive_files_to_usb": 20,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 19,
+        "timestamp": "2026-08-12 18:33:30",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 6.85,
+        "confidence": 6.85,
+        "top_factors": [],
+        "features": {
+            "logon_count": 23,
+            "off_hours_logons": 28,
+            "distinct_pcs": 27,
+            "usb_connects": 30,
+            "off_hours_usb": 20,
+            "files_copied_to_usb": 2,
+            "sensitive_files_to_usb": 5,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 20,
+        "timestamp": "2026-08-13 19:16:21",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 7.82,
+        "confidence": 7.82,
+        "top_factors": [],
+        "features": {
+            "logon_count": 20,
+            "off_hours_logons": 0,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 21,
+        "timestamp": "2026-08-16 15:16:53",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 3.65,
+        "confidence": 3.65,
+        "top_factors": [],
+        "features": {
+            "logon_count": 0,
+            "off_hours_logons": 0,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 22,
+        "timestamp": "2026-08-16 15:27:13",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 2.86,
+        "confidence": 2.86,
+        "top_factors": [],
+        "features": {
+            "logon_count": 20,
+            "off_hours_logons": 18,
+            "distinct_pcs": 20,
+            "usb_connects": 15,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 23,
+        "timestamp": "2026-08-16 17:08:20",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 1.9,
+        "confidence": 1.9,
+        "top_factors": [],
+        "features": {
+            "logon_count": 35,
+            "off_hours_logons": 20,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 24,
+        "timestamp": "2026-08-16 17:12:38",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 2.86,
+        "confidence": 2.86,
+        "top_factors": [],
+        "features": {
+            "logon_count": 36,
+            "off_hours_logons": 30,
+            "distinct_pcs": 21,
+            "usb_connects": 27,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 25,
+        "timestamp": "2026-08-16 17:16:30",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 7.82,
+        "confidence": 7.82,
+        "top_factors": [],
+        "features": {
+            "logon_count": 31,
+            "off_hours_logons": 0,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 26,
+        "timestamp": "2026-08-16 17:17:22",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 5.47,
+        "confidence": 5.47,
+        "top_factors": [],
+        "features": {
+            "logon_count": 17,
+            "off_hours_logons": 0,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 50,
+            "sensitive_files_to_usb": 27,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 27,
+        "timestamp": "2026-08-16 17:30:34",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "INSIDER",
+        "severity": "Critical",
+        "risk_score_100": 97.24,
+        "confidence": 97.24,
+        "top_factors": [],
+        "features": {
+            "logon_count": 34,
+            "off_hours_logons": 26,
+            "distinct_pcs": 37,
+            "usb_connects": 22,
+            "off_hours_usb": 21,
+            "files_copied_to_usb": 59,
+            "sensitive_files_to_usb": 62,
+            "total_emails_sent": 73,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 28,
+        "timestamp": "2026-08-16 22:50:04",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "INSIDER",
+        "severity": "Critical",
+        "risk_score_100": 97.24,
+        "confidence": 97.24,
+        "top_factors": [],
+        "features": {
+            "logon_count": 32,
+            "off_hours_logons": 30,
+            "distinct_pcs": 27,
+            "usb_connects": 20,
+            "off_hours_usb": 18,
+            "files_copied_to_usb": 61,
+            "sensitive_files_to_usb": 84,
+            "total_emails_sent": 37,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 29,
+        "timestamp": "2026-08-16 23:07:21",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 5.47,
+        "confidence": 5.47,
+        "top_factors": [],
+        "features": {
+            "logon_count": 66,
+            "off_hours_logons": 0,
+            "distinct_pcs": 20,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 68,
+            "sensitive_files_to_usb": 68,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 30,
+        "timestamp": "2026-08-16 23:12:46",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 3.72,
+        "confidence": 3.72,
+        "top_factors": [],
+        "features": {
+            "logon_count": 41,
+            "off_hours_logons": 0,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 76,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 31,
+        "timestamp": "2026-08-16 23:16:32",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.89,
+        "confidence": 0.89,
+        "top_factors": [],
+        "features": {
+            "logon_count": 33,
+            "off_hours_logons": 40,
+            "distinct_pcs": 32,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 76,
+            "sensitive_files_to_usb": 80,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 32,
+        "timestamp": "2026-08-16 23:17:37",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "INSIDER",
+        "severity": "Critical",
+        "risk_score_100": 91.13,
+        "confidence": 91.13,
+        "top_factors": [],
+        "features": {
+            "logon_count": 33,
+            "off_hours_logons": 56,
+            "distinct_pcs": 32,
+            "usb_connects": 90,
+            "off_hours_usb": 75,
+            "files_copied_to_usb": 76,
+            "sensitive_files_to_usb": 80,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 33,
+        "timestamp": "2026-08-16 23:53:05",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "INSIDER",
+        "severity": "Critical",
+        "risk_score_100": 91.13,
+        "confidence": 91.13,
+        "top_factors": [],
+        "features": {
+            "logon_count": 30,
+            "off_hours_logons": 26,
+            "distinct_pcs": 27,
+            "usb_connects": 26,
+            "off_hours_usb": 23,
+            "files_copied_to_usb": 66,
+            "sensitive_files_to_usb": 81,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 34,
+        "timestamp": "2026-08-17 16:53:02",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 0.89,
+        "confidence": 0.89,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.0889
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": -0.8504
+            },
+            {
+                "feature": "Logon Count",
+                "shap_value": 0.6115
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.5601
+            },
+            {
+                "feature": "Team",
+                "shap_value": -0.476
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.3881
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": -0.3323
+            },
+            {
+                "feature": "Role",
+                "shap_value": -0.3039
+            }
+        ],
+        "features": {
+            "logon_count": 57,
+            "off_hours_logons": 50,
+            "distinct_pcs": 57,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 87,
+            "sensitive_files_to_usb": 99,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 35,
+        "timestamp": "2026-08-21 14:51:17",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 8.41,
+        "confidence": 8.41,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.2293
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": 1.1808
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.8205
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.4396
+            },
+            {
+                "feature": "Off-Hours USB",
+                "shap_value": -0.3874
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3464
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": -0.2594
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": -0.2529
+            }
+        ],
+        "features": {
+            "logon_count": 45,
+            "off_hours_logons": 42,
+            "distinct_pcs": 40,
+            "usb_connects": 37,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 61,
+            "sensitive_files_to_usb": 70,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 36,
+        "timestamp": "2026-08-21 14:51:40",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 16.84,
+        "confidence": 16.84,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.2164
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": 0.8987
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.8542
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": 0.6791
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.4755
+            },
+            {
+                "feature": "Off-Hours USB",
+                "shap_value": -0.443
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3416
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": -0.2284
+            }
+        ],
+        "features": {
+            "logon_count": 45,
+            "off_hours_logons": 42,
+            "distinct_pcs": 40,
+            "usb_connects": 37,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 105,
+            "sensitive_files_to_usb": 98,
+            "total_emails_sent": 37,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 37,
+        "timestamp": "2026-08-21 14:51:47",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 16.84,
+        "confidence": 16.84,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.2164
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": 0.8987
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.8542
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": 0.6791
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.4755
+            },
+            {
+                "feature": "Off-Hours USB",
+                "shap_value": -0.443
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3416
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": -0.2284
+            }
+        ],
+        "features": {
+            "logon_count": 45,
+            "off_hours_logons": 42,
+            "distinct_pcs": 40,
+            "usb_connects": 37,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 105,
+            "sensitive_files_to_usb": 148,
+            "total_emails_sent": 37,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 38,
+        "timestamp": "2026-08-21 14:51:59",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 16.84,
+        "confidence": 16.84,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.2164
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": 0.8987
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.8542
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": 0.6791
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.4755
+            },
+            {
+                "feature": "Off-Hours USB",
+                "shap_value": -0.443
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3416
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": -0.2284
+            }
+        ],
+        "features": {
+            "logon_count": 30,
+            "off_hours_logons": 31,
+            "distinct_pcs": 29,
+            "usb_connects": 37,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 105,
+            "sensitive_files_to_usb": 148,
+            "total_emails_sent": 37,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 39,
+        "timestamp": "2026-08-21 14:52:07",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 16.84,
+        "confidence": 16.84,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.2164
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": 0.8987
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.8542
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": 0.6791
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.4755
+            },
+            {
+                "feature": "Off-Hours USB",
+                "shap_value": -0.443
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3416
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": -0.2284
+            }
+        ],
+        "features": {
+            "logon_count": 30,
+            "off_hours_logons": 31,
+            "distinct_pcs": 29,
+            "usb_connects": 37,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 105,
+            "sensitive_files_to_usb": 148,
+            "total_emails_sent": 82,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 40,
+        "timestamp": "2026-08-21 14:52:12",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 16.84,
+        "confidence": 16.84,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.2164
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": 0.8987
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.8542
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": 0.6791
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.4755
+            },
+            {
+                "feature": "Off-Hours USB",
+                "shap_value": -0.443
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3416
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": -0.2284
+            }
+        ],
+        "features": {
+            "logon_count": 30,
+            "off_hours_logons": 31,
+            "distinct_pcs": 29,
+            "usb_connects": 37,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 88,
+            "sensitive_files_to_usb": 148,
+            "total_emails_sent": 82,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 41,
+        "timestamp": "2026-08-21 14:52:23",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 16.84,
+        "confidence": 16.84,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.2164
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": 0.8987
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.8542
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": 0.6791
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.4755
+            },
+            {
+                "feature": "Off-Hours USB",
+                "shap_value": -0.443
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.3416
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": -0.2284
+            }
+        ],
+        "features": {
+            "logon_count": 58,
+            "off_hours_logons": 52,
+            "distinct_pcs": 29,
+            "usb_connects": 37,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 88,
+            "sensitive_files_to_usb": 148,
+            "total_emails_sent": 82,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 42,
+        "timestamp": "2026-08-21 14:52:36",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "INSIDER",
+        "severity": "Critical",
+        "risk_score_100": 97.24,
+        "confidence": 97.24,
+        "top_factors": [
+            {
+                "feature": "Off-Hours USB",
+                "shap_value": 1.7651
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": 1.7308
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": 0.9798
+            },
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -0.8994
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.6462
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.5251
+            },
+            {
+                "feature": "Logon Count",
+                "shap_value": 0.4825
+            },
+            {
+                "feature": "Sensitive Files to USB",
+                "shap_value": -0.2069
+            }
+        ],
+        "features": {
+            "logon_count": 58,
+            "off_hours_logons": 52,
+            "distinct_pcs": 73,
+            "usb_connects": 56,
+            "off_hours_usb": 46,
+            "files_copied_to_usb": 88,
+            "sensitive_files_to_usb": 148,
+            "total_emails_sent": 82,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 43,
+        "timestamp": "2026-08-22 13:30:12",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 1.9,
+        "confidence": 1.9,
+        "top_factors": [
+            {
+                "feature": "USB Connections",
+                "shap_value": -1.328
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.6112
+            },
+            {
+                "feature": "Team",
+                "shap_value": -0.5255
+            },
+            {
+                "feature": "http_requests",
+                "shap_value": -0.4128
+            },
+            {
+                "feature": "Role",
+                "shap_value": -0.3292
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": -0.3246
+            },
+            {
+                "feature": "External Emails Sent",
+                "shap_value": -0.3062
+            },
+            {
+                "feature": "Logon Count",
+                "shap_value": 0.289
+            }
+        ],
+        "features": {
+            "logon_count": 28,
+            "off_hours_logons": 24,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 0,
+            "sensitive_files_to_usb": 0,
+            "total_emails_sent": 0,
+            "external_emails_sent": 0,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    },
+    {
+        "id": 44,
+        "timestamp": "2026-08-22 13:31:18",
+        "user_email": "sri072214@gmail.com",
+        "prediction": "NORMAL",
+        "severity": "Low",
+        "risk_score_100": 7.02,
+        "confidence": 7.02,
+        "top_factors": [
+            {
+                "feature": "Files Copied to USB",
+                "shap_value": -2.1351
+            },
+            {
+                "feature": "Total Emails Sent",
+                "shap_value": 1.4419
+            },
+            {
+                "feature": "USB Connections",
+                "shap_value": -0.6151
+            },
+            {
+                "feature": "Supervisor",
+                "shap_value": -0.5915
+            },
+            {
+                "feature": "Logon Count",
+                "shap_value": 0.39
+            },
+            {
+                "feature": "Team",
+                "shap_value": -0.3641
+            },
+            {
+                "feature": "Total Attachments",
+                "shap_value": 0.3501
+            },
+            {
+                "feature": "Total Email Size",
+                "shap_value": -0.3208
+            }
+        ],
+        "features": {
+            "logon_count": 28,
+            "off_hours_logons": 24,
+            "distinct_pcs": 0,
+            "usb_connects": 0,
+            "off_hours_usb": 0,
+            "files_copied_to_usb": 50,
+            "sensitive_files_to_usb": 25,
+            "total_emails_sent": 31,
+            "external_emails_sent": 12,
+            "total_attachments": 0,
+            "total_email_size": 0,
+            "http_requests": 0,
+            "cloud_job_visits": 0,
+            "role_encoded": 0,
+            "department_encoded": 0,
+            "team_encoded": 0,
+            "supervisor_encoded": 0
+        }
+    }
+]

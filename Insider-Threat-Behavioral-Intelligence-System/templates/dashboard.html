@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}Dashboard · InsightGuard{% endblock %}
+{% block content %}
+<h1>AI Insider Threat Behavioural Intelligence System</h1>
+<p class="subtitle">Enterprise dashboard for behavioural analysis and insider threat detection using Machine Learning.</p>
+
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:1.5rem">
+  <div class="card" style="padding:1.2rem">
+    <div style="font-size:.7rem;color:var(--muted);text-transform:uppercase">Employees</div>
+    <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.8rem">{{ stats.total_employees }}</div>
+  </div>
+  <div class="card" style="padding:1.2rem">
+    <div style="font-size:.7rem;color:var(--muted);text-transform:uppercase">Predictions Run</div>
+    <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.8rem">{{ stats.total_predictions }}</div>
+  </div>
+  <div class="card" style="padding:1.2rem">
+    <div style="font-size:.7rem;color:var(--muted);text-transform:uppercase">High Risk</div>
+    <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.8rem;color:var(--danger)">{{ stats.high_risk_count }}</div>
+  </div>
+  <div class="card" style="padding:1.2rem">
+    <div style="font-size:.7rem;color:var(--muted);text-transform:uppercase">Safe</div>
+    <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.8rem;color:var(--success)">{{ stats.safe_count }}</div>
+  </div>
+</div>
+
+<div class="card">
+  <h2 style="font-family:'Syne',sans-serif;font-size:1rem;color:var(--accent);margin-bottom:1rem">🚨 Top Risk Predictions</h2>
+  {% if top_risk %}
+  <table>
+    <thead><tr><th>Analyst</th><th>Time</th><th>Prediction</th><th>Risk Score</th><th>Severity</th></tr></thead>
+    <tbody>
+    {% for p in top_risk %}
+      <tr>
+        <td>{{ p.user_email }}</td>
+        <td>{{ p.timestamp }}</td>
+        <td>{{ p.prediction }}</td>
+        <td><span class="badge {{ 'high' if p.prediction=='INSIDER' else 'safe' }}">{{ p.risk_score_100 }}</span></td>
+        <td>{{ p.severity }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+    <p style="color:var(--muted);font-size:.85rem">No predictions run yet. Visit the <a href="/predictions" style="color:var(--accent)">Predictions</a> page to analyze employee behavior.</p>
+  {% endif %}
+</div>
+
+<div class="card">
+  <h2 style="font-family:'Syne',sans-serif;font-size:1rem;color:var(--accent);margin-bottom:1rem">🔔 Recent Insider Alerts</h2>
+  {% if alerts %}
+  <table>
+    <thead><tr><th>Analyst</th><th>Time</th><th>Severity</th><th>Risk Score</th></tr></thead>
+    <tbody>
+    {% for a in alerts %}
+      <tr>
+        <td>{{ a.user_email }}</td>
+        <td>{{ a.timestamp }}</td>
+        <td><span class="badge high">{{ a.severity }}</span></td>
+        <td>{{ a.risk_score_100 }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+    <p style="color:var(--muted);font-size:.85rem">No alerts yet.</p>
+  {% endif %}
+</div>
+{% endblock %}
